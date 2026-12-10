@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestión de clientes</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <nav>
+    <button data-vista="nosotros" class="activa">Quiénes somos</button>
+    <button data-vista="solicitud">Solicitud de préstamo</button>
+    <button id="salir">Cerrar sesión</button>
+  </nav>
+  <main class="panel">
+    <section id="nosotros">
+      <h2>Misión</h2>
+      <p>Facilitar préstamos totalmente en línea, con procesos claros, rápidos y responsables para las personas en Colombia.</p>
+      <h2>Visión</h2>
+      <p>Ser en 2030 una entidad digital de préstamos reconocida en el país por su confianza, transparencia y buen servicio.</p>
+      <!-- Reemplace el enlace por el video real de la empresa -->
+      <a class="boton" href="https://www.youtube.com/" target="_blank" rel="noopener">Ver video corporativo</a>
+    </section>
+    <section id="solicitud" hidden>
+      <h2>Solicitud de préstamo</h2>
+      <form id="formulario">
+        <label>Primer nombre <input name="nombre" required></label>
+        <label>Fecha de nacimiento <input name="fecha" type="date" required></label>
+        <label>Profesión <input name="profesion" required></label>
+        <label>Salario 1 (COP) <input name="s1" type="number" min="1" required></label>
+        <label>Salario 2 (COP) <input name="s2" type="number" min="1" required></label>
+        <label>Salario 3 (COP) <input name="s3" type="number" min="1" required></label>
+        <button>Guardar</button>
+      </form>
+      <p id="resultado" role="status"></p>
+    </section>
+  </main>
+  <script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
